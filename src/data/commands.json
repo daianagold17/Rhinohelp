@@ -1,0 +1,1717 @@
+[
+  {
+    "nombre": "Line",
+    "nombre_es": "Línea",
+    "categoria": "Curvas",
+    "subCategoria": "Creación de Curvas",
+    "descripcion": "Crea segmentos de líneas rectas.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/line.png",
+    "colloquialisms": ["linea", "recta", "polilinea"],
+    "consejo": "Activa Ortho (F8) para asegurar líneas perfectamente horizontales o verticales.",
+    "subCommands": [
+      {
+        "nombre": "Line",
+        "nombre_es": "Línea Única",
+        "descripcion": "Crea un único segmento de línea recta.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/line.png",
+        "consejo": "Ideal para conexiones rápidas entre dos puntos."
+      },
+      {
+        "nombre": "Polyline",
+        "nombre_es": "Polilínea",
+        "descripcion": "Crea una serie de segmentos de líneas rectas unidas.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/polyline.png",
+        "consejo": "Puedes cerrar la polilínea automáticamente escribiendo 'C' o haciendo clic en el punto inicial."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Cuál es la forma más rápida de dibujar una línea perfectamente horizontal o vertical?",
+      "opciones": [
+        "Usando la referencia a objetos 'Fin'",
+        "Activando el modo Ortho (F8)",
+        "Introduciendo coordenadas manualmente",
+        "Usando la opción 'Línea normal a superficie'"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Activar Ortho (F8) restringe el movimiento a 90 grados, garantizando líneas rectas perfectas.",
+      "feedbackIncorrecto": "No exactamente. Aunque otras opciones pueden funcionar, la forma más rápida y común es activar el modo Ortho (F8)."
+    }
+  },
+  {
+    "nombre": "Circle",
+    "nombre_es": "Círculo",
+    "categoria": "Curvas",
+    "subCategoria": "Creación de Curvas",
+    "descripcion": "Dibuja un círculo a partir de un centro y radio, diámetro o puntos en la circunferencia.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/circle.png",
+    "colloquialisms": ["circulo", "redondo"],
+    "consejo": "Usa la opción '3Puntos' para crear un círculo que pase por tres puntos específicos.",
+    "subCommands": [
+      {
+        "nombre": "Circle",
+        "nombre_es": "Centro y Radio",
+        "descripcion": "Dibuja un círculo a partir de un punto central y un radio.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/circle.png",
+        "consejo": "Puedes escribir el valor del radio directamente en la línea de comandos para mayor precisión."
+      },
+      {
+        "nombre": "Circle Diameter",
+        "nombre_es": "Diámetro",
+        "descripcion": "Dibuja un círculo a partir de dos puntos opuestos en el diámetro.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/circle_diameter.png",
+        "consejo": "Ideal para encajar un círculo exactamente entre dos líneas paralelas o puntos conocidos."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Qué opción del comando Círculo permite crearlo a partir de tres puntos en el espacio?",
+      "opciones": [
+        "Centro y Radio",
+        "Diámetro",
+        "3Puntos",
+        "Tangente"
+      ],
+      "respuestaCorrecta": 2,
+      "feedbackCorrecto": "¡Correcto! La opción '3Puntos' es ideal para ajustar un círculo a tres ubicaciones específicas.",
+      "feedbackIncorrecto": "No es correcto. 'Centro y Radio' es el método estándar, pero para tres puntos específicos debes usar '3Puntos'."
+    }
+  },
+  {
+    "nombre": "Arc",
+    "nombre_es": "Arco",
+    "categoria": "Curvas",
+    "subCategoria": "Creación de Curvas",
+    "descripcion": "Dibuja un arco circular utilizando diferentes métodos.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/arc.png",
+    "colloquialisms": ["arco", "curva circular"],
+    "consejo": "El método por defecto es Centro-Inicio-Ángulo, pero existen variantes muy útiles para encajar arcos en geometrías existentes.",
+    "subCommands": [
+      {
+        "nombre": "Arc",
+        "nombre_es": "Centro, Inicio, Ángulo",
+        "descripcion": "Dibuja un arco a partir de un centro, un punto inicial y un ángulo.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/arc.png",
+        "consejo": "Es el método estándar. El arco se dibuja en sentido antihorario por defecto."
+      },
+      {
+        "nombre": "Arc: Start, End, Point on arc",
+        "nombre_es": "Inicio, Fin, Punto en arco",
+        "descripcion": "Dibuja un arco que pasa por tres puntos específicos.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/arc_sep.png",
+        "consejo": "Ideal cuando conoces exactamente por dónde debe pasar la curva."
+      },
+      {
+        "nombre": "Arc: Start, End, Direction at start",
+        "nombre_es": "Inicio, Fin, Dirección",
+        "descripcion": "Dibuja un arco definiendo los puntos extremos y la dirección de la tangente inicial.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/arc_sed.png",
+        "consejo": "Perfecto para crear transiciones suaves (tangentes) desde una línea u otra curva."
+      },
+      {
+        "nombre": "Arc: Start, End, Radius",
+        "nombre_es": "Inicio, Fin, Radio",
+        "descripcion": "Dibuja un arco con un radio específico entre dos puntos.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/arc_ser.png",
+        "consejo": "Útil cuando necesitas un arco con una curvatura exacta entre dos apoyos."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿En qué sentido se dibuja un arco por defecto en Rhino?",
+      "opciones": [
+        "Sentido horario",
+        "Sentido antihorario",
+        "Depende de la vista",
+        "Siempre hacia la derecha"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Por defecto, Rhino dibuja los arcos en sentido antihorario.",
+      "feedbackIncorrecto": "Incorrecto. La mayoría de los comandos de dibujo circular en Rhino siguen el sentido antihorario por defecto."
+    }
+  },
+  {
+    "nombre": "Rectangle",
+    "nombre_es": "Rectángulo",
+    "categoria": "Curvas",
+    "subCategoria": "Creación de Curvas",
+    "descripcion": "Dibuja una polilínea rectangular cerrada.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/rectangle_corner.png",
+    "colloquialisms": ["rectangulo", "cuadrado", "marco"],
+    "consejo": "Usa la opción 'Redondeado' para crear esquinas curvas directamente al dibujar el rectángulo.",
+    "quiz": {
+      "pregunta": "¿Qué opción del comando Rectangle permite crear esquinas redondeadas?",
+      "opciones": [
+        "3Puntos",
+        "Vertical",
+        "Redondeado",
+        "Centro"
+      ],
+      "respuestaCorrecta": 2,
+      "feedbackCorrecto": "¡Correcto! La opción 'Redondeado' permite definir un radio para las esquinas del rectángulo.",
+      "feedbackIncorrecto": "No es así. Para obtener esquinas curvas al instante, debes seleccionar la opción 'Redondeado' en la línea de comandos."
+    }
+  },
+  {
+    "nombre": "Ellipse",
+    "nombre_es": "Elipse",
+    "categoria": "Curvas",
+    "subCategoria": "Creación de Curvas",
+    "descripcion": "Dibuja una curva elíptica cerrada a partir de focos o un centro y ejes.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/ellipse.png",
+    "colloquialisms": ["elipse", "ovalo", "huevo"],
+    "consejo": "Puedes crear una elipse a partir de sus focos usando la opción 'Focos'.",
+    "subCommands": [
+      {
+        "nombre": "Ellipse",
+        "nombre_es": "Desde Centro (Radio)",
+        "descripcion": "Dibuja una elipse a partir de su centro y los radios de sus ejes.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/ellipse.png",
+        "consejo": "Es el método por defecto. Define el centro, luego el eje mayor y finalmente el eje menor."
+      },
+      {
+        "nombre": "Ellipse: Diameter",
+        "nombre_es": "Desde Diámetro",
+        "descripcion": "Dibuja una elipse definiendo el diámetro de su eje principal.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/ellipse_diameter.png",
+        "consejo": "Útil para encajar la elipse entre dos puntos extremos conocidos."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Cuál es el método por defecto para dibujar una elipse?",
+      "opciones": [
+        "A partir de focos",
+        "Centro y ejes",
+        "A partir de un rectángulo",
+        "Por deformación de un círculo"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Rhino pide primero el centro y luego los extremos de los dos ejes (mayor y menor).",
+      "feedbackIncorrecto": "Incorrecto. El método estándar es definir el centro y luego la longitud de sus dos ejes principales."
+    }
+  },
+  {
+    "nombre": "Polygon",
+    "nombre_es": "Polígono",
+    "categoria": "Curvas",
+    "subCategoria": "Creación de Curvas",
+    "descripcion": "Dibuja una polilínea cerrada con un número específico de lados.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/polygon.png",
+    "colloquialisms": ["poligono", "hexagono", "pentagono", "triangulo"],
+    "consejo": "Puedes cambiar el número de lados escribiendo el valor deseado antes de colocar el centro.",
+    "subCommands": [
+      {
+        "nombre": "Polygon",
+        "nombre_es": "Polígono: Centro y Radio",
+        "descripcion": "Dibuja un polígono a partir de un centro y un radio (inscrito o circunscrito).",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/polygon.png",
+        "consejo": "Es el método estándar. Te permite definir si el polígono estará dentro (inscrito) o fuera (circunscrito) de un círculo imaginario."
+      },
+      {
+        "nombre": "Polygon: Edge",
+        "nombre_es": "Polígono: Por Lado",
+        "descripcion": "Dibuja un polígono definiendo la longitud y posición de uno de sus lados.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/polygon_edge.png",
+        "consejo": "Perfecto cuando conoces la medida exacta de un lado y necesitas construir el resto del polígono a partir de ahí."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Cuál es el número mínimo de lados que puede tener un polígono en Rhino?",
+      "opciones": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "respuestaCorrecta": 2,
+      "feedbackCorrecto": "¡Correcto! Un polígono requiere al menos 3 lados para formar una figura cerrada (un triángulo).",
+      "feedbackIncorrecto": "No es así. El polígono con menos lados posible es el triángulo, que tiene 3 lados."
+    }
+  },
+  {
+    "nombre": "Project",
+    "nombre_es": "Proyectar",
+    "categoria": "Curvas",
+    "subCategoria": "Curvas desde y hacia Objetos",
+    "descripcion": "Proyecta curvas sobre superficies o polisuperficies.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/project.png",
+    "colloquialisms": ["proyectar", "calcar", "estampar"],
+    "consejo": "La proyección ocurre en la dirección normal al plano de construcción actual.",
+    "quiz": {
+      "pregunta": "¿En qué dirección se proyectan las curvas por defecto al usar el comando Project?",
+      "opciones": [
+        "Hacia el centro del objeto",
+        "Normal al plano de construcción actual",
+        "En el eje Z universal",
+        "Hacia la cámara"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! La proyección se realiza perpendicularmente al plano de construcción (CPlane) activo.",
+      "feedbackIncorrecto": "No es así. El comando proyecta los objetos siguiendo la dirección normal del plano de construcción actual."
+    }
+  },
+  {
+    "nombre": "Offset",
+    "nombre_es": "Desfase",
+    "categoria": "Curvas",
+    "subCategoria": "Edición de Curvas",
+    "descripcion": "Crea una copia de una curva a una distancia específica.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/offset.png",
+    "colloquialisms": ["paralela", "distancia", "desfase"],
+    "consejo": "Usa la opción 'AmbosLados' para crear desfases en ambas direcciones simultáneamente.",
+    "quiz": {
+      "pregunta": "¿Qué opción de Offset permite crear una copia a ambos lados de la curva original al mismo tiempo?",
+      "opciones": [
+        "Distancia",
+        "Esquina",
+        "AmbosLados",
+        "Tapar"
+      ],
+      "respuestaCorrecta": 2,
+      "feedbackCorrecto": "¡Correcto! 'AmbosLados' duplica la curva en ambas direcciones con un solo clic.",
+      "feedbackIncorrecto": "Incorrecto. La opción específica para esto se llama 'AmbosLados'."
+    }
+  },
+  {
+    "nombre": "OffsetMultiple",
+    "nombre_es": "Desfase Múltiple",
+    "categoria": "Curvas",
+    "subCategoria": "Edición de Curvas",
+    "descripcion": "Crea múltiples copias de una curva a distancias variables.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/offsetmultiple.png",
+    "colloquialisms": ["desfases multiples", "varios offsets", "copias paralelas"],
+    "consejo": "Es ideal para crear contornos o patrones complejos. Puedes hacer clic en el visor para definir las distancias de forma interactiva.",
+    "quiz": {
+      "pregunta": "¿Puedes usar 'Desfase Múltiple' para crear copias hacia adentro y hacia afuera al mismo tiempo?",
+      "opciones": [
+        "Sí, haciendo clic a ambos lados de la curva original",
+        "No, solo funciona en una dirección a la vez",
+        "Sí, pero solo si la curva es cerrada",
+        "No, para eso se usa el comando Desfase normal con la opción AmbosLados"
+      ],
+      "respuestaCorrecta": 0,
+      "feedbackCorrecto": "¡Exacto! Simplemente haz clic a ambos lados de la curva para crear desfases en ambas direcciones de forma interactiva.",
+      "feedbackIncorrecto": "Incorrecto. Sí es posible, y es una de las grandes ventajas de este comando para crear efectos de contorno rápidamente."
+    }
+  },
+  {
+    "nombre": "Curve",
+    "nombre_es": "Curva",
+    "categoria": "Curvas",
+    "subCategoria": "Creación de Curvas",
+    "descripcion": "Herramientas avanzadas para la creación de curvas suaves, espirales y transiciones entre curvas.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/curve.png",
+    "colloquialisms": ["curva", "spline", "helice", "espiral", "interpolar"],
+    "consejo": "Las curvas son la base de la mayoría de los modelos en Rhino. Mantén el número de puntos bajo para mayor suavidad.",
+    "subCommands": [
+      {
+        "nombre": "Curve",
+        "nombre_es": "Curva de Puntos de Control",
+        "descripcion": "Crea una curva a partir de puntos de control que no necesariamente toca.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/curve.png",
+        "consejo": "Es el método más estándar para diseño orgánico."
+      },
+      {
+        "nombre": "InterpCrv",
+        "nombre_es": "Curva por Puntos",
+        "descripcion": "Dibuja una curva que pasa exactamente a través de los puntos seleccionados.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/interpcrv.png",
+        "consejo": "Ideal cuando necesitas que la curva toque ubicaciones precisas."
+      },
+      {
+        "nombre": "Helix",
+        "nombre_es": "Hélice",
+        "descripcion": "Crea una curva en forma de hélice (resorte) alrededor de un eje.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/helix.png",
+        "consejo": "Puedes definir el número de giros o la distancia entre ellos (paso)."
+      },
+      {
+        "nombre": "Spiral",
+        "nombre_es": "Espiral",
+        "descripcion": "Crea una curva en forma de espiral plana o 3D.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/spiral.png",
+        "consejo": "A diferencia de la hélice, permite radios diferentes al inicio y al final."
+      },
+      {
+        "nombre": "TweenCurves",
+        "nombre_es": "Curvas Intermedias",
+        "descripcion": "Crea curvas de transición entre dos curvas abiertas o cerradas.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/tweencurves.png",
+        "consejo": "Perfecto para generar gradaciones de forma entre dos perfiles."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Cuál es la principal diferencia entre el comando Curve (Puntos de Control) e InterpCrv (Interpolar)?",
+      "opciones": [
+        "Curve es más rápida",
+        "InterpCrv obliga a la curva a pasar por los puntos, mientras que Curve usa los puntos como guías de atracción",
+        "Curve solo funciona en 2D",
+        "No hay ninguna diferencia"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! InterpCrv interpola los puntos (pasa por ellos), mientras que Curve crea una curva NURBS donde los puntos controlan la curvatura desde fuera.",
+      "feedbackIncorrecto": "Incorrecto. La diferencia radica en si la curva 'toca' o no los puntos que vas marcando en pantalla."
+    }
+  },
+  {
+    "nombre": "DupEdge",
+    "nombre_es": "Duplicar Borde",
+    "categoria": "Curvas",
+    "subCategoria": "Curvas desde y hacia Objetos",
+    "descripcion": "Crea una curva a partir del borde de una superficie o sólido.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/dupedge.png",
+    "colloquialisms": ["copiar borde", "extraer linea", "contorno de cara"],
+    "consejo": "Es fundamental para crear curvas de referencia basadas en la geometría 3D existente.",
+    "quiz": {
+      "pregunta": "¿Para qué se utiliza principalmente el comando DupEdge?",
+      "opciones": [
+        "Para mover una superficie",
+        "Para crear una curva a partir del borde de una superficie",
+        "Para borrar bordes",
+        "Para cambiar el color de un sólido"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! DupEdge extrae el borde de una geometría 3D para usarlo como una curva independiente.",
+      "feedbackIncorrecto": "Incorrecto. DupEdge sirve para 'Duplicar Borde', es decir, convertir un borde de sólido en una curva."
+    }
+  },
+  {
+    "nombre": "Fillet",
+    "nombre_es": "Empalmar Curvas",
+    "categoria": "Curvas",
+    "subCategoria": "Edición de Curvas",
+    "descripcion": "Redondea la esquina entre dos curvas con un radio específico.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/fillet.png",
+    "colloquialisms": ["redondear esquina", "suavizar union"],
+    "consejo": "Si el radio es 0, las curvas se extenderán o recortarán hasta formar una esquina viva.",
+    "quiz": {
+      "pregunta": "¿Qué sucede si aplicas un Fillet con radio 0 entre dos líneas que no se tocan?",
+      "opciones": [
+        "Se borran las líneas",
+        "Se unen formando una esquina viva (en punta)",
+        "No sucede nada",
+        "Se crea un círculo pequeño"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Un Fillet de radio 0 es un truco común para cerrar esquinas perfectamente.",
+      "feedbackIncorrecto": "No es así. El radio 0 obliga a las líneas a encontrarse en un punto, creando una esquina perfecta."
+    }
+  },
+  {
+    "nombre": "Loft",
+    "nombre_es": "Transición",
+    "categoria": "Superficies",
+    "subCategoria": "Creación de Superficies",
+    "descripcion": "Crea una superficie que se ajusta entre dos o más curvas.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/loft.png",
+    "colloquialisms": ["conectar curvas", "piel"],
+    "consejo": "Asegúrate que todas las curvas tengan la misma dirección para evitar torsiones.",
+    "quiz": {
+      "pregunta": "¿Qué es lo más importante al seleccionar curvas para un comando Loft?",
+      "opciones": [
+        "Que tengan el mismo color",
+        "Que todas tengan la misma dirección",
+        "Que sean todas círculos",
+        "Que estén en capas diferentes"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Si las curvas tienen direcciones opuestas, la superficie resultante se torcerá (twist).",
+      "feedbackIncorrecto": "Incorrecto. La dirección de las curvas es crítica en Loft para evitar que la superficie se cruce sobre sí misma."
+    }
+  },
+  {
+    "nombre": "ExtrudeCrv",
+    "nombre_es": "Extrusión de Curva",
+    "categoria": "Sólidos",
+    "descripcion": "Crea un sólido extruyendo una curva en línea recta.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/extrudecrv.png",
+    "colloquialisms": ["levantar", "dar volumen"],
+    "consejo": "La curva base debe ser cerrada y plana para crear un sólido. Si no, crearás una superficie.",
+    "subCategoria": "Creación de Sólidos",
+    "quiz": {
+      "pregunta": "¿Qué requisito debe cumplir una curva para generar un sólido cerrado al extruirla?",
+      "opciones": [
+        "Debe ser roja",
+        "Debe ser una curva cerrada y plana",
+        "Debe ser una línea recta",
+        "Debe estar en el origen"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Solo las curvas cerradas y planas pueden generar sólidos con tapas (Caps) automáticas.",
+      "feedbackIncorrecto": "No es así. Para que la extrusión sea un sólido (con tapas), la curva original debe ser cerrada y plana."
+    }
+  },
+  {
+    "nombre": "Sphere",
+    "nombre_es": "Esfera",
+    "categoria": "Sólidos",
+    "subCategoria": "Creación de Sólidos",
+    "descripcion": "Crea una esfera sólida a partir de un centro y un radio.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/sphere.png",
+    "colloquialisms": ["esfera", "bola", "pelota"],
+    "consejo": "Puedes crear una esfera basándote en su diámetro o ajustándola a 3 o 4 puntos en el espacio.",
+    "quiz": {
+      "pregunta": "¿Cuál es el método por defecto para crear una esfera en Rhino?",
+      "opciones": [
+        "A partir de 4 puntos",
+        "Centro y Radio",
+        "A partir de un cuadrado",
+        "Por revolución de un arco"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! El método estándar pide primero el centro y luego el radio (o diámetro).",
+      "feedbackIncorrecto": "Incorrecto. Aunque hay varios métodos, el más común y el que pide Rhino por defecto es Centro y Radio."
+    }
+  },
+  {
+    "nombre": "Box",
+    "nombre_es": "Caja",
+    "categoria": "Sólidos",
+    "subCategoria": "Creación de Sólidos",
+    "descripcion": "Crea un sólido rectangular o cubo.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/box.png",
+    "colloquialisms": ["caja", "cubo", "rectangulo solido", "prisma"],
+    "consejo": "Define la base primero y luego la altura. Mantén presionada la tecla Shift para crear un cubo perfecto.",
+    "quiz": {
+      "pregunta": "¿Qué tecla debes mantener presionada mientras dibujas la base de una caja para que sea un cuadrado perfecto (cubo)?",
+      "opciones": [
+        "Ctrl",
+        "Alt",
+        "Shift (Mayús)",
+        "Tab"
+      ],
+      "respuestaCorrecta": 2,
+      "feedbackCorrecto": "¡Correcto! Mantener Shift restringe las dimensiones para crear un cuadrado en la base.",
+      "feedbackIncorrecto": "No es correcto. La tecla Shift se usa en Rhino para restringir proporciones y crear formas regulares como cubos."
+    }
+  },
+  {
+    "nombre": "Cylinder",
+    "nombre_es": "Cilindro",
+    "categoria": "Sólidos",
+    "subCategoria": "Creación de Sólidos",
+    "descripcion": "Crea un cilindro sólido.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/cylinder.png",
+    "colloquialisms": ["cilindro", "tubo solido"],
+    "consejo": "Después de definir la base circular, puedes extruirlo en cualquier dirección, no solo verticalmente.",
+    "quiz": {
+      "pregunta": "¿Es posible crear un cilindro que no sea vertical respecto al plano de construcción?",
+      "opciones": [
+        "No, siempre son verticales",
+        "Sí, usando la opción 'Dirección' o cambiando la vista",
+        "Solo si el cilindro es hueco",
+        "Solo en la vista Perspectiva"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Puedes definir la altura en cualquier dirección del espacio.",
+      "feedbackIncorrecto": "Incorrecto. Rhino permite orientar la extrusión de los cilindros en cualquier dirección."
+    }
+  },
+  {
+    "nombre": "Cone",
+    "nombre_es": "Cono",
+    "categoria": "Sólidos",
+    "subCategoria": "Creación de Sólidos",
+    "descripcion": "Crea un cono sólido.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/cone.png",
+    "colloquialisms": ["cono"],
+    "consejo": "Para un cono perfecto, el vértice debe estar alineado con el centro de la base. Activa SmartTrack para facilitar esto.",
+    "quiz": {
+      "pregunta": "¿Qué herramienta de ayuda al dibujo facilita alinear el vértice del cono con el centro de su base?",
+      "opciones": [
+        "Ortho",
+        "SmartTrack",
+        "Grid Snap",
+        "Planar"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! SmartTrack permite capturar puntos de referencia y proyectar líneas de alineación.",
+      "feedbackIncorrecto": "No es del todo correcto. SmartTrack es la herramienta ideal para encontrar alineaciones dinámicas entre puntos."
+    }
+  },
+  {
+    "nombre": "Pyramid",
+    "nombre_es": "Pirámide",
+    "categoria": "Sólidos",
+    "subCategoria": "Creación de Sólidos",
+    "descripcion": "Crea una pirámide sólida con una base poligonal.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/pyramid.png",
+    "colloquialisms": ["piramide"],
+    "consejo": "Puedes cambiar el número de lados de la base en la línea de comandos antes de dibujarla.",
+    "quiz": {
+      "pregunta": "¿Cómo puedes crear una pirámide de base triangular (tetraedro) usando el comando Pyramid?",
+      "opciones": [
+        "No se puede",
+        "Cambiando el número de lados a 3",
+        "Escalando una caja",
+        "Usando el comando Cone"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Puedes especificar el número de lados de la base poligonal antes de colocar el primer punto.",
+      "feedbackIncorrecto": "Incorrecto. El comando Pyramid permite definir cuántos lados tiene la base (3 para un triángulo, 4 para un cuadrado, etc.)."
+    }
+  },
+  {
+    "nombre": "Tube",
+    "nombre_es": "Tubo",
+    "categoria": "Sólidos",
+    "subCategoria": "Creación de Sólidos",
+    "descripcion": "Crea un cilindro hueco con un grosor de pared definido.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/tube.png",
+    "colloquialisms": ["tubo", "caño con grosor"],
+    "consejo": "Define primero el radio exterior y luego el interior para establecer el grosor de la pared.",
+    "quiz": {
+      "pregunta": "¿Qué define el grosor de la pared en el comando Tube?",
+      "opciones": [
+        "La altura del tubo",
+        "La diferencia entre el radio exterior e interior",
+        "El número de caras",
+        "La capa en la que está"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! El grosor es la distancia entre los dos círculos concéntricos que forman la base.",
+      "feedbackIncorrecto": "No es así. El grosor se determina por la distancia entre el radio exterior y el radio interior que definas."
+    }
+  },
+  {
+    "nombre": "TruncatedCone",
+    "nombre_es": "Cono Truncado",
+    "categoria": "Sólidos",
+    "subCategoria": "Creación de Sólidos",
+    "descripcion": "Crea un cono sólido con la punta cortada.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/truncatedcone.png",
+    "colloquialisms": ["cono cortado", "cono sin punta"],
+    "consejo": "Define el radio de la base, luego la altura y finalmente el radio del corte superior.",
+    "quiz": {
+      "pregunta": "¿Cuál es la principal diferencia entre un Cone y un TruncatedCone?",
+      "opciones": [
+        "El color",
+        "Que el truncado tiene una cara plana en la parte superior en lugar de un vértice",
+        "Que el truncado es hueco",
+        "No hay diferencia"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Un cono truncado termina en un círculo plano en lugar de terminar en punta.",
+      "feedbackIncorrecto": "Incorrecto. La palabra 'truncado' significa que se le ha cortado la punta, resultando en una cara plana superior."
+    }
+  },
+  {
+    "nombre": "TruncatedPyramid",
+    "nombre_es": "Pirámide Truncada",
+    "categoria": "Sólidos",
+    "subCategoria": "Creación de Sólidos",
+    "descripcion": "Crea una pirámide sólida con la punta cortada.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/truncatedpyramid.png",
+    "colloquialisms": ["piramide cortada", "piramide sin punta"],
+    "consejo": "Funciona de manera similar al cono truncado, pero con una base poligonal que puedes personalizar.",
+    "quiz": {
+      "pregunta": "¿Qué sucede si el radio superior de una Pirámide Truncada se establece en 0?",
+      "opciones": [
+        "El comando falla",
+        "Se convierte en una pirámide normal con punta",
+        "Se crea un plano",
+        "Se vuelve invisible"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Al no haber radio superior, todas las caras convergen en un solo punto (vértice).",
+      "feedbackIncorrecto": "No es correcto. Si el radio superior es cero, la forma resultante es una pirámide estándar con vértice."
+    }
+  },
+
+  {
+    "nombre": "BooleanOperations",
+    "nombre_es": "Operaciones Booleanas",
+    "categoria": "Sólidos",
+    "subCategoria": "Edición de Sólidos",
+    "descripcion": "Conjunto de herramientas para combinar, restar o dividir sólidos mediante operaciones lógicas.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/booleanunion.png",
+    "colloquialisms": ["booleanas", "unir solidos", "restar solidos", "cortar solidos"],
+    "consejo": "Para que las operaciones booleanas funcionen correctamente, los objetos deben ser sólidos cerrados y estar intersectados.",
+    "subCommands": [
+      {
+        "nombre": "BooleanUnion",
+        "nombre_es": "Unión Booleana",
+        "descripcion": "Combina dos o más sólidos en uno solo, eliminando las partes internas.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/booleanunion.png",
+        "consejo": "Limpia las intersecciones internas para crear un volumen único."
+      },
+      {
+        "nombre": "BooleanDifference",
+        "nombre_es": "Diferencia Booleana",
+        "descripcion": "Resta el volumen de un sólido a otro.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/booleandifference.png",
+        "consejo": "Primero selecciona el objeto que se queda, luego el que corta."
+      },
+      {
+        "nombre": "BooleanIntersection",
+        "nombre_es": "Intersección Booleana",
+        "descripcion": "Conserva solo el volumen compartido entre los sólidos.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/booleanintersection.png",
+        "consejo": "Útil para obtener la forma del 'choque' entre dos piezas."
+      },
+      {
+        "nombre": "BooleanSplit",
+        "nombre_es": "Partición Booleana",
+        "descripcion": "Divide un objeto usando otro como cortador, conservando todas las piezas.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/booleansplit.png",
+        "consejo": "No elimina nada, solo separa los volúmenes en la intersección."
+      },
+      {
+        "nombre": "Boolean2Objects",
+        "nombre_es": "Booleanas de 2 Objetos",
+        "descripcion": "Permite elegir interactivamente entre todos los resultados posibles.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/boolean2objects.png",
+        "consejo": "Ideal si no sabes qué operación necesitas exactamente."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Cuál es el requisito principal para que una operación booleana tenga éxito en Rhino?",
+      "opciones": [
+        "Que los objetos sean del mismo color",
+        "Que los objetos sean sólidos cerrados y se intersecten",
+        "Que los objetos estén en capas diferentes",
+        "Que los objetos sean líneas"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Las booleanas requieren volúmenes cerrados (Manifold) para calcular correctamente el interior y exterior.",
+      "feedbackIncorrecto": "No es así. Si los objetos están abiertos o no se tocan, Rhino no puede calcular la operación lógica de volumen."
+    }
+  },
+  {
+    "nombre": "FilletEdge",
+    "nombre_es": "Empalmar Borde",
+    "categoria": "Sólidos",
+    "descripcion": "Redondea los bordes de un sólido.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/filletedge.png",
+    "colloquialisms": ["redondear", "suavizar borde"],
+    "consejo": "Aplica los redondeos más grandes primero y luego los más pequeños para mejores resultados.",
+    "subCategoria": "Edición de Sólidos",
+    "quiz": {
+      "pregunta": "¿Qué se recomienda hacer al aplicar FilletEdge a un sólido con varios bordes de diferentes tamaños?",
+      "opciones": [
+        "Aplicar todos a la vez",
+        "Aplicar los radios más grandes primero y luego los más pequeños",
+        "Aplicar los pequeños primero",
+        "No importa el orden"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Aplicar primero los radios grandes evita conflictos geométricos con los redondeos pequeños posteriores.",
+      "feedbackIncorrecto": "Incorrecto. En Rhino, el orden de los redondeos es clave: siempre empieza por los radios de mayor tamaño."
+    }
+  },
+  {
+    "nombre": "ChamferEdge",
+    "nombre_es": "Achaflanar Borde",
+    "categoria": "Sólidos",
+    "subCategoria": "Edición de Sólidos",
+    "descripcion": "Crea una superficie de chaflán plana a lo largo de los bordes de un sólido.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/chamferedge.png",
+    "colloquialisms": ["achaflanar", "biselar borde", "corte plano en borde"],
+    "consejo": "Puedes definir dos distancias diferentes para crear un chaflán asimétrico y controlar el ángulo del corte.",
+    "quiz": {
+      "pregunta": "¿Qué tipo de superficie crea el comando ChamferEdge en los bordes de un sólido?",
+      "opciones": [
+        "Una superficie redondeada",
+        "Una superficie plana (biselada)",
+        "Una superficie esférica",
+        "No crea ninguna superficie"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! A diferencia de Fillet, Chamfer crea un corte plano o bisel en la esquina.",
+      "feedbackIncorrecto": "No es correcto. Chamfer (Achaflanar) genera una transición plana, mientras que Fillet genera una redondeada."
+    }
+  },
+  {
+    "nombre": "Move",
+    "nombre_es": "Mover",
+    "categoria": "Transformación",
+    "descripcion": "Desplaza objetos de una ubicación a otra.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/move.png",
+    "colloquialisms": ["mover", "desplazar"],
+    "consejo": "Usa las referencias a objetos (Osnaps) para mover elementos con precisión milimétrica.",
+    "quiz": {
+      "pregunta": "¿Qué herramienta es esencial para mover un objeto desde un punto exacto (como una esquina) a otro?",
+      "opciones": [
+        "Grid Snap",
+        "Referencias a objetos (Osnaps)",
+        "Ortho",
+        "Gumball"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Los Osnaps (Fin, Cerca, Cen, etc.) permiten capturar puntos geométricos exactos.",
+      "feedbackIncorrecto": "Incorrecto. Aunque el Gumball ayuda, para precisión milimétrica basada en la geometría necesitas los Osnaps."
+    }
+  },
+  {
+    "nombre": "Rotate",
+    "nombre_es": "Rotar",
+    "categoria": "Transformación",
+    "descripcion": "Gira objetos alrededor de un punto base.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/rotate.png",
+    "colloquialisms": ["girar", "rotar"],
+    "consejo": "Puedes copiar mientras rotas seleccionando la opción 'Copiar=Sí' en la línea de comandos.",
+    "quiz": {
+      "pregunta": "¿Cómo puedes rotar un objeto y mantener el original en su posición inicial?",
+      "opciones": [
+        "No se puede",
+        "Usando la opción 'Copiar=Sí' en el comando Rotate",
+        "Borrando el objeto después",
+        "Cambiando de capa"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! La opción 'Copiar' permite generar nuevas instancias rotadas sin perder la original.",
+      "feedbackIncorrecto": "No es así. Casi todos los comandos de transformación en Rhino tienen una opción 'Copiar' en la línea de comandos."
+    }
+  },
+  {
+    "nombre": "Scale",
+    "nombre_es": "Escalar",
+    "categoria": "Transformación",
+    "descripcion": "Cambia el tamaño de los objetos de manera uniforme o no uniforme.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/scale.png",
+    "colloquialisms": ["escalar", "hacer mas grande", "hacer mas chico", "cambiar tamaño"],
+    "consejo": "El escalado uniforme mantiene las proporciones. Usa las variantes 1D o 2D para estirar objetos en direcciones específicas.",
+    "subCommands": [
+      {
+        "nombre": "Scale",
+        "nombre_es": "Escalar (3D)",
+        "descripcion": "Cambia el tamaño de forma uniforme en todas las direcciones (X, Y y Z).",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/scale.png",
+        "consejo": "Mantiene las proporciones originales del objeto."
+      },
+      {
+        "nombre": "Scale1D",
+        "nombre_es": "Escalar 1D",
+        "descripcion": "Cambia el tamaño en una sola dirección.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/scale1d.png",
+        "consejo": "Ideal para estirar o encoger un objeto a lo largo de un eje sin afectar su grosor o anchura."
+      },
+      {
+        "nombre": "Scale2D",
+        "nombre_es": "Escalar 2D",
+        "descripcion": "Cambia el tamaño uniformemente en dos direcciones (X e Y), pero no en Z.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/scale2d.png",
+        "consejo": "Útil para cambiar el tamaño de la planta de un objeto manteniendo su altura intacta."
+      },
+      {
+        "nombre": "ScaleNU",
+        "nombre_es": "Escalar No Uniforme",
+        "descripcion": "Cambia el tamaño con factores diferentes para X, Y y Z.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/scalenu.png",
+        "consejo": "Permite un control total sobre la deformación del objeto en cada eje."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Qué comando de escala usarías para estirar una columna solo hacia arriba sin que se haga más ancha?",
+      "opciones": [
+        "Scale",
+        "Scale2D",
+        "Scale1D",
+        "ScaleNU"
+      ],
+      "respuestaCorrecta": 2,
+      "feedbackCorrecto": "¡Correcto! Scale1D es perfecto para modificar una sola dimensión manteniendo las otras constantes.",
+      "feedbackIncorrecto": "Incorrecto. Para escalar en una única dirección (un solo eje), el comando específico es Scale1D."
+    }
+  },
+  {
+    "nombre": "Sweep1",
+    "nombre_es": "Barrido por 1 Carril",
+    "categoria": "Superficies",
+    "subCategoria": "Creación de Superficies",
+    "descripcion": "Crea una superficie barriendo una curva de sección a lo largo de un carril.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/sweep1.png",
+    "colloquialisms": ["barrido", "tuberia"],
+    "consejo": "La curva de sección debe estar preferiblemente perpendicular al inicio del carril.",
+    "quiz": {
+      "pregunta": "¿Qué elementos mínimos necesitas para realizar un Sweep1?",
+      "opciones": [
+        "Dos carriles y una sección",
+        "Un carril y una curva de sección",
+        "Tres puntos en el espacio",
+        "Una superficie y una línea"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Necesitas una curva que sirva de camino (carril) y otra que defina la forma (sección).",
+      "feedbackIncorrecto": "No es así. Sweep1 (Barrido por 1 carril) requiere exactamente un carril y al menos una sección."
+    }
+  },
+  {
+    "nombre": "Sweep2",
+    "nombre_es": "Barrido por 2 Carriles",
+    "categoria": "Superficies",
+    "subCategoria": "Creación de Superficies",
+    "descripcion": "Crea una superficie barriendo una curva de sección a lo largo de dos carriles.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/sweep2.png",
+    "colloquialisms": ["barrido doble", "riel doble"],
+    "consejo": "Los carriles deben ser continuos. Si tienes problemas, intenta reconstruir las curvas de carril.",
+    "quiz": {
+      "pregunta": "¿Cuándo es preferible usar Sweep2 en lugar de Sweep1?",
+      "opciones": [
+        "Cuando quieres que la superficie sea más brillante",
+        "Cuando necesitas controlar la forma de la superficie en ambos bordes",
+        "Cuando solo tienes una curva",
+        "Nunca, son iguales"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Sweep2 permite que la sección se adapte a dos caminos diferentes simultáneamente.",
+      "feedbackIncorrecto": "Incorrecto. Sweep2 se usa cuando la forma debe seguir y adaptarse a dos guías laterales."
+    }
+  },
+  {
+    "nombre": "PlanarSrf",
+    "nombre_es": "Superficie Plana",
+    "categoria": "Superficies",
+    "subCategoria": "Creación de Superficies",
+    "descripcion": "Crea una superficie plana a partir de curvas planas cerradas.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/planarsrf.png",
+    "colloquialisms": ["rellenar curva", "tapa plana"],
+    "consejo": "Todas las curvas seleccionadas deben estar en el mismo plano para que el comando funcione.",
+    "quiz": {
+      "pregunta": "¿Qué condición deben cumplir las curvas para que PlanarSrf genere una superficie?",
+      "opciones": [
+        "Deben ser curvas abiertas",
+        "Deben ser curvas cerradas y estar en el mismo plano (coplanares)",
+        "Deben ser de color azul",
+        "Deben estar en capas diferentes"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! PlanarSrf solo rellena curvas que forman un contorno cerrado y plano.",
+      "feedbackIncorrecto": "No es así. Si las curvas no están en el mismo plano o no están cerradas, el comando fallará."
+    }
+  },
+  {
+    "nombre": "Plane",
+    "nombre_es": "Plano",
+    "categoria": "Superficies",
+    "subCategoria": "Creación de Superficies",
+    "descripcion": "Dibuja una superficie rectangular plana.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/plane.png",
+    "colloquialisms": ["rectangulo superficie", "suelo", "cara plana"],
+    "consejo": "Puedes crear un plano vertical o inclinado cambiando la vista o usando la opción '3Puntos'.",
+    "quiz": {
+      "pregunta": "¿Cuál es la forma más rápida de crear un plano que no sea horizontal?",
+      "opciones": [
+        "Dibujarlo en una vista lateral (Frontal o Derecha)",
+        "Dibujarlo siempre en la vista Superior",
+        "No se puede",
+        "Usando el comando Line"
+      ],
+      "respuestaCorrecta": 0,
+      "feedbackCorrecto": "¡Correcto! Los planos se dibujan paralelos al CPlane de la vista activa.",
+      "feedbackIncorrecto": "Incorrecto. Rhino dibuja el plano sobre el plano de construcción de la vista donde haces clic."
+    }
+  },
+  {
+    "nombre": "Picture",
+    "nombre_es": "Imagen",
+    "categoria": "Superficies",
+    "subCategoria": "Creación de Superficies",
+    "descripcion": "Crea una superficie rectangular con una imagen de textura aplicada.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/picture.png",
+    "colloquialisms": ["foto", "referencia", "calcar imagen"],
+    "consejo": "Úsalo para poner planos o bocetos de fondo y calcar sobre ellos con precisión.",
+    "quiz": {
+      "pregunta": "¿Para qué sirve principalmente el comando Picture en Rhino?",
+      "opciones": [
+        "Para editar fotos como en Photoshop",
+        "Para insertar una imagen como referencia visual sobre una superficie plana",
+        "Para renderizar el modelo",
+        "Para imprimir pantalla"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Picture crea un objeto rectangular con la imagen, ideal para calcar planos o bocetos.",
+      "feedbackIncorrecto": "No es así. Picture se usa para traer imágenes externas al espacio de trabajo como guías de modelado."
+    }
+  },
+  {
+    "nombre": "OffsetSrf",
+    "nombre_es": "Desfase de Superficie",
+    "categoria": "Superficies",
+    "subCategoria": "Edición de Superficies",
+    "descripcion": "Crea una copia de una superficie a una distancia específica.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/offsetsrf.png",
+    "colloquialisms": ["espesor superficie", "paralela 3d"],
+    "consejo": "Usa la opción 'Sólido=Sí' para dar grosor real a una superficie y convertirla en un sólido.",
+    "quiz": {
+      "pregunta": "¿Cómo puedes convertir una superficie delgada en un sólido con espesor usando OffsetSrf?",
+      "opciones": [
+        "Cambiando el color",
+        "Activando la opción 'Sólido=Sí' en la línea de comandos",
+        "Usando el comando Join",
+        "No se puede"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! La opción 'Sólido' crea caras laterales que cierran el volumen entre la superficie original y la nueva.",
+      "feedbackIncorrecto": "Incorrecto. Para generar un volumen cerrado (sólido), debes marcar la opción 'Sólido=Sí' antes de finalizar el comando."
+    }
+  },
+  {
+    "nombre": "ExtendSrf",
+    "nombre_es": "Extender Superficie",
+    "categoria": "Superficies",
+    "subCategoria": "Edición de Superficies",
+    "descripcion": "Alarga una superficie desde uno de sus bordes.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/extendsrf.png",
+    "colloquialisms": ["alargar cara", "estirar superficie"],
+    "consejo": "Puedes extender la superficie siguiendo su curvatura natural o en línea recta.",
+    "quiz": {
+      "pregunta": "¿Qué sucede si extiendes una superficie curva usando la opción 'Suave' (Smooth)?",
+      "opciones": [
+        "La extensión sigue la curvatura de la superficie original",
+        "La extensión es siempre plana",
+        "La superficie se rompe",
+        "Se convierte en un sólido"
+      ],
+      "respuestaCorrecta": 0,
+      "feedbackCorrecto": "¡Correcto! La opción suave mantiene la continuidad de la curvatura original en la parte extendida.",
+      "feedbackIncorrecto": "No es así. 'Suave' permite que la superficie crezca manteniendo su forma curva natural."
+    }
+  },
+  {
+    "nombre": "FilletSrf",
+    "nombre_es": "Empalmar Superficies",
+    "categoria": "Superficies",
+    "subCategoria": "Edición de Superficies",
+    "descripcion": "Crea una superficie de empalme redondeada entre dos superficies.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/filletsrf.png",
+    "colloquialisms": ["redondear union", "suavizar encuentro"],
+    "consejo": "Asegúrate de que las superficies se crucen o estén lo suficientemente cerca para el radio seleccionado.",
+    "quiz": {
+      "pregunta": "¿Qué crea el comando FilletSrf entre dos superficies?",
+      "opciones": [
+        "Una línea de intersección",
+        "Una superficie de transición redondeada",
+        "Un sólido nuevo",
+        "Un hueco"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! FilletSrf genera una nueva superficie curva que une suavemente las dos originales.",
+      "feedbackIncorrecto": "Incorrecto. El comando genera un 'filete' o redondeo, que es una superficie de transición curva."
+    }
+  },
+  {
+    "nombre": "ChamferSrf",
+    "nombre_es": "Achaflanar Superficies",
+    "categoria": "Superficies",
+    "subCategoria": "Edición de Superficies",
+    "descripcion": "Crea una superficie de chaflán plana entre dos superficies.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/chamfersrf.png",
+    "colloquialisms": ["chaflan", "bisel", "corte plano"],
+    "consejo": "Puedes definir distancias diferentes para cada superficie para crear chaflanes asimétricos.",
+    "quiz": {
+      "pregunta": "¿Cuál es la diferencia visual entre FilletSrf y ChamferSrf?",
+      "opciones": [
+        "Ninguna",
+        "Fillet es redondeado y Chamfer es plano (en ángulo)",
+        "Chamfer es más brillante",
+        "Fillet solo funciona en sólidos"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Fillet crea una curva, mientras que Chamfer crea una cara plana inclinada.",
+      "feedbackIncorrecto": "No es así. Chamfer (Achaflanar) siempre produce una superficie de unión plana y recta."
+    }
+  },
+  {
+    "nombre": "ConnectSrf",
+    "nombre_es": "Conectar Superficies",
+    "categoria": "Superficies",
+    "subCategoria": "Edición de Superficies",
+    "descripcion": "Extiende y recorta superficies para que se unan en sus bordes.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/connectsrf.png",
+    "colloquialisms": ["unir caras", "cerrar esquina", "encontrar superficies"],
+    "consejo": "Es la forma más rápida de cerrar esquinas entre dos superficies que no llegan a tocarse.",
+    "quiz": {
+      "pregunta": "¿Qué hace el comando ConnectSrf si las superficies seleccionadas están separadas?",
+      "opciones": [
+        "Las borra",
+        "Las extiende y recorta hasta que se encuentran en una arista común",
+        "Crea una esfera entre ellas",
+        "No hace nada"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Es como un 'Fillet' de radio 0 para superficies, forzando un encuentro limpio.",
+      "feedbackIncorrecto": "Incorrecto. ConnectSrf alarga las superficies hasta que chocan, creando una unión perfecta."
+    }
+  },
+  {
+    "nombre": "Revolve",
+    "nombre_es": "Revolución",
+    "categoria": "Superficies",
+    "subCategoria": "Creación de Superficies",
+    "descripcion": "Crea una superficie de revolución a partir de una curva de perfil.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/revolve.png",
+    "colloquialisms": ["revolucionar", "torno"],
+    "consejo": "El eje de revolución determina el centro del objeto. Dibuja una línea de ayuda si es necesario.",
+    "quiz": {
+      "pregunta": "¿Qué define la forma circular de un objeto creado con Revolve?",
+      "opciones": [
+        "El color de la curva",
+        "El eje de revolución alrededor del cual gira la curva de perfil",
+        "La longitud de la curva",
+        "El plano de construcción"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! El eje actúa como el centro de un torno, determinando cómo gira el perfil en el espacio.",
+      "feedbackIncorrecto": "No es así. El eje de revolución es la línea imaginaria (o dibujada) sobre la cual gira el perfil para crear el volumen."
+    }
+  },
+  {
+    "nombre": "Pipe",
+    "nombre_es": "Tubería",
+    "categoria": "Sólidos",
+    "subCategoria": "Creación de Sólidos",
+    "descripcion": "Crea una tubería a lo largo de una curva.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/pipe.png",
+    "colloquialisms": ["tubo", "caño"],
+    "consejo": "Puedes usar diferentes radios al inicio y al final para crear formas cónicas.",
+    "subCommands": [
+      {
+        "nombre": "Pipe: Rounded",
+        "nombre_es": "Tubería con Bordes Redondeados",
+        "descripcion": "Crea una tubería con tapas esféricas en los extremos, ideal para estructuras tubulares.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/pipe_cap_round.png",
+        "consejo": "Esta variante es perfecta para visualizar rápidamente estructuras de caños o muebles, ya que resuelve las uniones de forma automática."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Es posible crear una tubería que cambie de grosor a lo largo de su recorrido?",
+      "opciones": [
+        "No, siempre tiene el mismo radio",
+        "Sí, introduciendo diferentes radios en distintos puntos de la curva",
+        "Solo si la curva es recta",
+        "Solo en Rhino para Mac"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Pipe permite definir múltiples radios a lo largo de la curva para crear transiciones de grosor.",
+      "feedbackIncorrecto": "Incorrecto. Rhino permite especificar radios variables en cualquier punto de la curva base."
+    }
+  },
+  {
+    "nombre": "Join",
+    "nombre_es": "Unir",
+    "categoria": "Transformación",
+    "descripcion": "Une dos o más curvas o superficies.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/join.png",
+    "colloquialisms": ["unir", "pegar", "juntar"],
+    "consejo": "Los extremos de las curvas o bordes de las superficies deben tocarse para que se puedan unir.",
+    "quiz": {
+      "pregunta": "¿Qué requisito es indispensable para que dos curvas se puedan unir con el comando Join?",
+      "opciones": [
+        "Que sean del mismo color",
+        "Que sus extremos estén en contacto (o dentro de la tolerancia)",
+        "Que sean ambas líneas rectas",
+        "Que estén en la misma capa"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Si hay una separación mayor a la tolerancia del modelo, el comando Join no funcionará.",
+      "feedbackIncorrecto": "No es así. Para unir objetos, sus extremos o bordes deben estar físicamente en contacto en el espacio 3D."
+    }
+  },
+  {
+    "nombre": "Trim",
+    "nombre_es": "Recortar",
+    "categoria": "Transformación",
+    "descripcion": "Corta y elimina porciones de un objeto en su intersección con otro.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/trim.png",
+    "colloquialisms": ["recortar", "cortar con forma"],
+    "consejo": "Primero selecciona los objetos cortantes y presiona Enter, luego selecciona lo que quieres eliminar.",
+    "quiz": {
+      "pregunta": "¿Qué sucede con la parte del objeto que seleccionas DESPUÉS de haber elegido los objetos cortantes en el comando Trim?",
+      "opciones": [
+        "Se duplica",
+        "Se elimina",
+        "Se cambia de capa",
+        "Se une al cortador"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! En Trim, lo que tocas es lo que desaparece.",
+      "feedbackIncorrecto": "Incorrecto. El comando Trim (Recortar) borra la parte específica del objeto que seleccionas con el cursor."
+    }
+  },
+  {
+    "nombre": "Split",
+    "nombre_es": "Partir",
+    "categoria": "Transformación",
+    "descripcion": "Divide objetos utilizando otros objetos como cortadores.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/split.png",
+    "colloquialisms": ["dividir", "separar"],
+    "consejo": "A diferencia de Trim, Split conserva todas las partes del objeto dividido.",
+    "quiz": {
+      "pregunta": "¿Cuál es la diferencia fundamental entre Trim y Split?",
+      "opciones": [
+        "Trim es más lento",
+        "Trim elimina una parte, mientras que Split solo divide el objeto conservando todas las piezas",
+        "Split solo funciona con líneas",
+        "No hay diferencia"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Usa Split cuando necesites conservar ambos lados del corte.",
+      "feedbackIncorrecto": "No es así. Trim borra la parte seleccionada; Split simplemente 'parte' el objeto en dos o más piezas independientes."
+    }
+  },
+  {
+    "nombre": "Shell",
+    "nombre_es": "Vaciar",
+    "categoria": "Sólidos",
+    "subCategoria": "Edición de Sólidos",
+    "descripcion": "Crea una cavidad hueca en un sólido con un grosor de pared específico.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/shell.png",
+    "colloquialisms": ["hueco", "vaciado", "espesor"],
+    "consejo": "Selecciona las caras que quieres eliminar para crear la apertura del vaciado.",
+    "quiz": {
+      "pregunta": "¿Qué sucede si no seleccionas ninguna cara al usar el comando Shell en un sólido cerrado?",
+      "opciones": [
+        "El comando falla",
+        "Se crea un hueco interno pero el sólido permanece cerrado por fuera",
+        "El sólido explota",
+        "Se borra el objeto"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Rhino creará el espesor hacia adentro, dejando el objeto hueco pero sellado.",
+      "feedbackIncorrecto": "Incorrecto. Si no seleccionas caras para eliminar, el comando genera un vaciado interno manteniendo la cáscara exterior intacta."
+    }
+  },
+  {
+    "nombre": "WireCut",
+    "nombre_es": "Corte por Alambre",
+    "categoria": "Sólidos",
+    "subCategoria": "Edición de Sólidos",
+    "descripcion": "Corta un sólido utilizando una curva abierta o cerrada, similar a un cortador de poliestireno.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/wirecut.png",
+    "colloquialisms": ["cortar con curva", "hilo caliente"],
+    "consejo": "Es muy útil para crear perfiles complejos en bloques sólidos rápidamente.",
+    "quiz": {
+      "pregunta": "¿Qué tipo de objeto se utiliza como 'herramienta de corte' en el comando WireCut?",
+      "opciones": [
+        "Otro sólido",
+        "Una curva (abierta o cerrada)",
+        "Un punto",
+        "Una luz"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! La curva actúa como el perfil de un cable que atraviesa el sólido para cortarlo.",
+      "feedbackIncorrecto": "No es así. WireCut utiliza una curva para proyectar un corte a través de un objeto sólido."
+    }
+  },
+  {
+    "nombre": "Cap",
+    "nombre_es": "Tapar Agujeros Planos",
+    "categoria": "Sólidos",
+    "subCategoria": "Edición de Sólidos",
+    "descripcion": "Cierra aberturas planas en superficies o polisuperficies para convertirlas en sólidos.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/cap.png",
+    "colloquialisms": ["tapar", "cerrar solido", "poner tapa"],
+    "consejo": "Solo funciona si los bordes del agujero son coplanares (están en el mismo plano).",
+    "quiz": {
+      "pregunta": "¿Por qué a veces el comando Cap no logra cerrar un agujero en una polisuperficie?",
+      "opciones": [
+        "Porque el objeto es demasiado grande",
+        "Porque los bordes del agujero no están en el mismo plano (no son coplanares)",
+        "Porque el objeto es de color rojo",
+        "Porque no hay suficiente memoria"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Cap solo puede crear tapas planas. Si el borde es curvo en 3D, necesitarás otros comandos como Patch o NetworkSrf.",
+      "feedbackIncorrecto": "No es así. La limitación técnica de Cap es que solo funciona sobre aberturas cuyos bordes sean perfectamente planos."
+    }
+  },
+  {
+    "nombre": "Array",
+    "nombre_es": "Matriz",
+    "categoria": "Transformación",
+    "descripcion": "Crea copias de objetos espaciadas uniformemente en filas, columnas y niveles (rectangular) o alrededor de un centro (polar).",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/array.png",
+    "colloquialisms": ["matriz", "copia multiple", "patron"],
+    "consejo": "Puedes usar 'ArrayPolar' para distribuir objetos en círculo o 'ArrayCrv' para seguirlos a lo largo de una línea curva.",
+    "subCommands": [
+      {
+        "nombre": "Array",
+        "nombre_es": "Matriz Rectangular",
+        "descripcion": "Copia y espacia objetos en columnas, filas y niveles.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/array.png",
+        "consejo": "Define el número de elementos en X, Y y Z. Si solo quieres 2D, deja Z en 1."
+      },
+      {
+        "nombre": "ArrayCrv",
+        "nombre_es": "Matriz por Curva",
+        "descripcion": "Copia y espacia objetos a lo largo de una curva.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/arraycrv.png",
+        "consejo": "Puedes elegir entre 'Número de elementos' o 'Distancia entre elementos' según lo que necesites."
+      },
+      {
+        "nombre": "ArrayPolar",
+        "nombre_es": "Matriz Polar",
+        "descripcion": "Copia y espacia objetos alrededor de una ubicación central.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/arraypolar.png",
+        "consejo": "Asegúrate de definir el ángulo a rellenar (normalmente 360 para un círculo completo)."
+      },
+      {
+        "nombre": "ArrayLinear",
+        "nombre_es": "Matriz Lineal",
+        "descripcion": "Copia y espacia objetos en una única dirección.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/arraylinear.png",
+        "consejo": "Es el método más rápido para crear una fila de objetos con un espaciado constante."
+      },
+      {
+        "nombre": "ArraySrf",
+        "nombre_es": "Matriz por Superficie",
+        "descripcion": "Copia y espacia objetos en filas y columnas sobre una superficie.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/arraysrf.png",
+        "consejo": "Los objetos se orientarán siguiendo la curvatura (normal) de la superficie automáticamente."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Qué parámetros son fundamentales definir al crear una Matriz Polar (ArrayPolar)?",
+      "opciones": [
+        "El número de elementos y el ángulo a rellenar",
+        "La distancia entre elementos y la dirección del eje X",
+        "El radio del círculo y el color de los objetos",
+        "La escala de los objetos y el plano de construcción"
+      ],
+      "respuestaCorrecta": 0,
+      "feedbackCorrecto": "¡Correcto! Para una matriz polar, necesitas especificar cuántas copias quieres y en qué ángulo (por ejemplo, 360 grados para un círculo completo) se distribuirán.",
+      "feedbackIncorrecto": "No es del todo correcto. Aunque algunos parámetros pueden ser útiles, los fundamentales para definir la distribución circular son el número de elementos y el ángulo total."
+    }
+  },
+  {
+    "nombre": "Align",
+    "nombre_es": "Alinear",
+    "categoria": "Transformación",
+    "descripcion": "Alinea objetos según sus cajas de contorno en una dirección específica.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/align.png",
+    "colloquialisms": ["alinear", "ordenar", "emparejar"],
+    "consejo": "Puedes alinear objetos respecto al plano de construcción actual o respecto a un objeto específico.",
+    "subCommands": [
+      {
+        "nombre": "Align Bottom",
+        "nombre_es": "Abajo",
+        "descripcion": "Alinea los bordes inferiores de los objetos.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/align_bottom.png",
+        "consejo": "Útil para asentar varios objetos sobre una misma línea base o suelo."
+      },
+      {
+        "nombre": "Align Concentric",
+        "nombre_es": "Concéntrico",
+        "descripcion": "Alinea los centros de los objetos en X, Y y Z.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/align_concentric.png",
+        "consejo": "Perfecto para centrar círculos, esferas o cualquier objeto respecto a otro."
+      },
+      {
+        "nombre": "Align HorizCenter",
+        "nombre_es": "Centro Horizontal",
+        "descripcion": "Alinea los centros horizontales de los objetos.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/align_horiz_center.png",
+        "consejo": "Alinea los objetos a lo largo de un eje vertical central."
+      },
+      {
+        "nombre": "Align Left",
+        "nombre_es": "Izquierda",
+        "descripcion": "Alinea los bordes izquierdos de los objetos.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/align_left.png",
+        "consejo": "Ideal para alinear una serie de piezas contra una pared o margen izquierdo."
+      },
+      {
+        "nombre": "Align Right",
+        "nombre_es": "Derecha",
+        "descripcion": "Alinea los bordes derechos de los objetos.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/align_right.png",
+        "consejo": "Igual que izquierda, pero tomando como referencia el punto más a la derecha de la selección."
+      },
+      {
+        "nombre": "Align Top",
+        "nombre_es": "Arriba",
+        "descripcion": "Alinea los bordes superiores de los objetos.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/align_top.png",
+        "consejo": "Útil para alinear techos o partes superiores de un conjunto de piezas."
+      },
+      {
+        "nombre": "Align VertCenter",
+        "nombre_es": "Centro Vertical",
+        "descripcion": "Alinea los centros verticales de los objetos.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/align_vertical_centers.png",
+        "consejo": "Alinea los objetos a lo largo de un eje horizontal central."
+      },
+      {
+        "nombre": "Distribute",
+        "nombre_es": "Distribuir",
+        "descripcion": "Espacia los objetos uniformemente entre los dos objetos más externos.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/distribute.png",
+        "consejo": "Puedes distribuir por centros o por huecos (espaciado uniforme entre bordes)."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Qué variante de alineación usarías para que varios círculos de diferentes tamaños compartan el mismo centro exacto?",
+      "opciones": [
+        "Align Top",
+        "Align Left",
+        "Align Concentric (Concéntrico)",
+        "Distribute"
+      ],
+      "respuestaCorrecta": 2,
+      "feedbackCorrecto": "¡Correcto! La alineación concéntrica hace coincidir los centros de todos los objetos seleccionados.",
+      "feedbackIncorrecto": "Incorrecto. Para que compartan el mismo centro en todos los ejes, debes usar la opción 'Concéntrico'."
+    }
+  },
+  {
+    "nombre": "Mirror",
+    "nombre_es": "Reflejar (Espejo)",
+    "categoria": "Transformación",
+    "descripcion": "Crea una copia simétrica de los objetos respecto a un eje.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/mirror.png",
+    "colloquialisms": ["espejo", "simetria", "reflejo"],
+    "consejo": "Define el eje de reflexión con dos puntos. Activa Ortho para espejos perfectos.",
+    "quiz": {
+      "pregunta": "¿Qué necesitas definir para realizar un comando Mirror?",
+      "opciones": [
+        "Un punto central",
+        "Un eje de reflexión (definido por dos puntos)",
+        "Un ángulo de rotación",
+        "Una distancia de desfase"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! El espejo se crea proyectando el objeto simétricamente respecto a la línea (eje) que dibujes.",
+      "feedbackIncorrecto": "Incorrecto. Mirror requiere un eje de simetría, el cual se define marcando dos puntos en el espacio."
+    }
+  },
+  {
+    "nombre": "Copy",
+    "nombre_es": "Copiar",
+    "categoria": "Transformación",
+    "descripcion": "Crea una o más copias de los objetos seleccionados.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/copy.png",
+    "colloquialisms": ["duplicar", "clonar", "copia"],
+    "consejo": "Usa la opción 'InSitu' para copiar un objeto exactamente en el mismo lugar.",
+    "quiz": {
+      "pregunta": "¿Qué hace la opción 'InSitu' dentro del comando Copy?",
+      "opciones": [
+        "Mueve el objeto a otra capa",
+        "Crea una copia exactamente en la misma posición que el original",
+        "Borra el original",
+        "Cambia el tamaño de la copia"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Es muy útil cuando quieres tener dos objetos idénticos superpuestos para luego modificar uno de ellos.",
+      "feedbackIncorrecto": "No es así. 'InSitu' significa 'en el lugar', por lo que crea el duplicado sin moverlo de su sitio original."
+    }
+  },
+  {
+    "nombre": "Explode",
+    "nombre_es": "Explotar",
+    "categoria": "Transformación",
+    "descripcion": "Descompone un objeto en sus componentes básicos (ej. polilínea en líneas).",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/explode.png",
+    "colloquialisms": ["descomponer", "separar", "romper"],
+    "consejo": "Si explotas un sólido, obtendrás las superficies individuales que lo componen.",
+    "subCommands": [
+      {
+        "nombre": "Explode",
+        "nombre_es": "Explotar (Click Izquierdo)",
+        "descripcion": "Descompone el objeto completamente.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/explode.png",
+        "consejo": "Útil para separar polilíneas o polisuperficies en todas sus partes."
+      },
+      {
+        "nombre": "ExtractSrf",
+        "nombre_es": "Extraer Superficie (Click Derecho)",
+        "descripcion": "Extrae una cara específica de una polisuperficie o sólido.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/extractsrf.png",
+        "consejo": "¡Atención! Se activa con CLICK DERECHO sobre el icono de explotar. Permite separar solo una cara sin romper todo el objeto."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Qué sucede si aplicas el comando Explode a un cubo sólido?",
+      "opciones": [
+        "Se convierte en una esfera",
+        "Se descompone en 6 superficies planas independientes",
+        "Se borra el cubo",
+        "Se convierte en una polilínea"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Explotar un sólido rompe las uniones entre sus caras, dejando superficies sueltas.",
+      "feedbackIncorrecto": "Incorrecto. Al explotar un sólido, este deja de ser un volumen cerrado y se convierte en el conjunto de superficies que lo formaban."
+    }
+  },
+  {
+    "nombre": "Group",
+    "nombre_es": "Agrupar",
+    "categoria": "Transformación",
+    "descripcion": "Organiza objetos seleccionados en una única unidad lógica.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/group.png",
+    "colloquialisms": ["agrupar", "juntar", "grupo"],
+    "consejo": "Agrupar objetos facilita la selección múltiple sin alterar su geometría individual.",
+    "quiz": {
+      "pregunta": "¿Qué sucede con la geometría de los objetos al agruparlos?",
+      "opciones": [
+        "Se fusionan en un solo sólido",
+        "Se mantienen independientes pero se seleccionan juntos",
+        "Se borran las partes internas",
+        "Cambian a la misma capa"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Agrupar solo afecta a la selección, no a la geometría de los objetos.",
+      "feedbackIncorrecto": "Incorrecto. A diferencia de la Unión Booleana, Agrupar no altera la forma de los objetos, solo cómo los seleccionas."
+    }
+  },
+  {
+    "nombre": "Ungroup",
+    "nombre_es": "Desagrupar",
+    "categoria": "Transformación",
+    "descripcion": "Deshace la organización de un grupo, volviendo los objetos independientes.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/ungroup.png",
+    "colloquialisms": ["desagrupar", "soltar grupo", "separar grupo"],
+    "consejo": "Puedes desagrupar niveles específicos de grupos anidados uno a la vez.",
+    "quiz": {
+      "pregunta": "¿Qué comando deshace la acción de 'Group'?",
+      "opciones": [
+        "Explode",
+        "Ungroup",
+        "BooleanSplit",
+        "Delete"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Exacto! Ungroup es el comando específico para disolver grupos sin romper la geometría (como haría Explode).",
+      "feedbackIncorrecto": "No es correcto. Aunque Explode puede funcionar en algunos casos, Ungroup es la herramienta diseñada específicamente para esto."
+    }
+  },
+  {
+    "nombre": "UVCurves",
+    "nombre_es": "Curvas UV",
+    "categoria": "Curvas",
+    "subCategoria": "Curvas desde y hacia Objetos",
+    "descripcion": "Herramientas para proyectar y aplicar curvas sobre superficies. Solo funciona en superficies individuales, no en polisuperficies.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/createuvcrv.png",
+    "colloquialisms": ["crear uv", "curvas uv", "desplegar curvas", "aplanar curvas", "aplicar uv"],
+    "consejo": "Recuerda que estas herramientas solo funcionan en superficies simples. Si tienes una polisuperficie, deberás extraer la superficie primero.",
+    "subCommands": [
+      {
+        "nombre": "CreateUVCrv",
+        "nombre_es": "Crear curvas UV",
+        "descripcion": "Proyecta el contorno y las curvas de corte de una superficie en el plano XY del mundo (clic izquierdo).",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/createuvcrv.png",
+        "consejo": "Recuerda que este comando solo funciona en superficies simples. Si tienes una polisuperficie, deberás extraer la superficie primero."
+      },
+      {
+        "nombre": "ApplyCrv",
+        "nombre_es": "Aplicar curvas UV",
+        "descripcion": "Envuelve curvas planas sobre una superficie (clic derecho).",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/applycrv.png",
+        "consejo": "Asegúrate de que las curvas planas estén dentro del rectángulo delimitador generado por Crear curvas UV para que se apliquen correctamente."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Sobre qué tipo de geometría NO funciona el comando Crear curvas UV?",
+      "opciones": [
+        "Superficies recortadas",
+        "Superficies sin recortar",
+        "Polisuperficies",
+        "Superficies planas"
+      ],
+      "respuestaCorrecta": 2,
+      "feedbackCorrecto": "¡Correcto! Crear curvas UV solo funciona en superficies individuales, no en polisuperficies.",
+      "feedbackIncorrecto": "Incorrecto. Recuerda que este comando tiene una limitación importante respecto a geometrías compuestas por múltiples caras."
+    }
+  },
+  {
+    "nombre": "BoundingBox",
+    "nombre_es": "Caja Delimitadora",
+    "categoria": "Transformación",
+    "descripcion": "Crea una caja o rectángulo que encierra completamente los objetos seleccionados.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/boundingbox.png",
+    "colloquialisms": ["caja delimitadora", "envolvente", "limites", "caja contenedora"],
+    "consejo": "Puedes elegir si la caja se alinea con el plano de construcción actual (CPlane) o con las coordenadas universales (World).",
+    "quiz": {
+      "pregunta": "¿Para qué sirve principalmente el comando BoundingBox?",
+      "opciones": [
+        "Para agrupar objetos",
+        "Para crear un sólido que envuelve exactamente los límites máximos de los objetos seleccionados",
+        "Para ocultar objetos dentro de una caja",
+        "Para cambiar el color de los objetos"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! Crea la caja más pequeña posible (alineada a los ejes) que contiene toda la geometría seleccionada.",
+      "feedbackIncorrecto": "Incorrecto. BoundingBox genera geometría nueva (una caja o rectángulo) que sirve como envolvente de los objetos."
+    }
+  },
+  {
+    "nombre": "TextObject",
+    "nombre_es": "Objeto de Texto",
+    "categoria": "Curvas",
+    "subCategoria": "Creación de Curvas",
+    "descripcion": "Crea texto en forma de curvas, superficies o sólidos 3D.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/textobject.png",
+    "colloquialisms": ["texto 3d", "letras", "escribir solido", "texto en curvas"],
+    "consejo": "A diferencia del comando 'Text' (que crea anotaciones 2D), TextObject crea geometría real que puedes extruir, cortar o renderizar.",
+    "quiz": {
+      "pregunta": "¿Cuál es la diferencia principal entre el comando 'Text' y 'TextObject'?",
+      "opciones": [
+        "TextObject solo permite usar una fuente",
+        "Text crea anotaciones 2D para planos, mientras que TextObject crea geometría real (curvas, superficies o sólidos)",
+        "TextObject es más rápido",
+        "No hay diferencia, son el mismo comando"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! TextObject es ideal para modelar letreros o grabar texto en objetos, ya que genera geometría 3D.",
+      "feedbackIncorrecto": "Incorrecto. La diferencia clave es el tipo de objeto que generan: anotaciones vs geometría modelable."
+    }
+  },
+  {
+    "nombre": "Dim",
+    "nombre_es": "Cotas",
+    "categoria": "Anotación",
+    "descripcion": "Herramientas para agregar medidas y dimensiones al modelo o plano.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/dim.png",
+    "colloquialisms": ["cotas", "medir", "dimensiones", "acotar"],
+    "consejo": "Asegúrate de configurar el 'Estilo de anotación' (Annotation Style) antes de acotar para que el tamaño del texto y las flechas sea el adecuado.",
+    "subCommands": [
+      {
+        "nombre": "Dim",
+        "nombre_es": "Cota Lineal",
+        "descripcion": "Crea una cota horizontal o vertical (alineada a los ejes X o Y).",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/dim.png",
+        "consejo": "Mide la distancia proyectada en los ejes, no la distancia real si los puntos están en diagonal."
+      },
+      {
+        "nombre": "DimAligned",
+        "nombre_es": "Cota Alineada",
+        "descripcion": "Crea una cota paralela a los dos puntos seleccionados.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/dimaligned.png",
+        "consejo": "Usa esta opción para medir la longitud real de líneas diagonales."
+      },
+      {
+        "nombre": "DimAngle",
+        "nombre_es": "Cota Angular",
+        "descripcion": "Mide el ángulo entre dos líneas.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/dimangle.png",
+        "consejo": "Puedes seleccionar dos líneas o definir el ángulo marcando el vértice y los extremos."
+      },
+      {
+        "nombre": "DimRadius",
+        "nombre_es": "Cota de Radio",
+        "descripcion": "Acota el radio de un círculo o arco.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/dimradius.png",
+        "consejo": "Coloca automáticamente el símbolo 'R' antes del valor."
+      },
+      {
+        "nombre": "DimDiameter",
+        "nombre_es": "Cota de Diámetro",
+        "descripcion": "Acota el diámetro de un círculo.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/dimdiameter.png",
+        "consejo": "Coloca automáticamente el símbolo 'Ø' antes del valor."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Qué comando debes usar para medir la longitud real de una línea que está dibujada en diagonal?",
+      "opciones": [
+        "Dim (Cota Lineal)",
+        "DimAligned (Cota Alineada)",
+        "DimAngle (Cota Angular)",
+        "BoundingBox"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! DimAligned crea una cota paralela a los puntos, mostrando la distancia real, mientras que Dim normal solo mostraría la distancia en X o Y.",
+      "feedbackIncorrecto": "Incorrecto. Si usas la cota lineal normal (Dim) en una línea diagonal, solo obtendrás la medida horizontal o vertical, no la longitud real de la línea."
+    }
+  },
+  {
+    "nombre": "MergeCoplanarFace",
+    "nombre_es": "Fusionar Caras Coplanares",
+    "categoria": "Sólidos",
+    "subCategoria": "Edición de Sólidos",
+    "descripcion": "Combina caras planas adyacentes de una polisuperficie en una sola cara. Limpia la geometría después de operaciones booleanas.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/mergecoplanarface.png",
+    "colloquialisms": ["unir caras", "limpiar solido", "fusionar caras planas", "marge coplanar face"],
+    "consejo": "Usa el click izquierdo para fusionar solo dos caras seleccionadas, o el click derecho para limpiar todo el sólido de una vez.",
+    "subCommands": [
+      {
+        "nombre": "Merge2CoplanarFaces",
+        "nombre_es": "Fusionar 2 Caras Coplanares (Click Izquierdo)",
+        "descripcion": "Combina únicamente dos caras planas adyacentes seleccionadas.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/mergecoplanarface.png",
+        "consejo": "Útil cuando quieres controlar exactamente qué caras se unen sin afectar el resto del modelo."
+      },
+      {
+        "nombre": "MergeAllCoplanarFaces",
+        "nombre_es": "Fusionar Todas las Caras Coplanares (Click Derecho)",
+        "descripcion": "Combina automáticamente todas las caras planas adyacentes en toda la polisuperficie.",
+        "iconUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/mergecoplanarface_rt.png",
+        "consejo": "La forma más rápida de simplificar y limpiar un sólido complejo."
+      }
+    ],
+    "quiz": {
+      "pregunta": "¿Qué acción realiza el click derecho en el icono de MergeCoplanarFace?",
+      "opciones": [
+        "Fusiona solo dos caras seleccionadas",
+        "Fusiona todas las caras coplanares de la polisuperficie",
+        "Separa las caras coplanares",
+        "Borra las caras planas"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! El click derecho ejecuta MergeAllCoplanarFaces, limpiando todo el sólido a la vez.",
+      "feedbackIncorrecto": "Incorrecto. El click derecho ejecuta la versión 'All' (Todas), fusionando todas las caras coplanares del objeto."
+    }
+  },
+  {
+    "nombre": "ShowEdges",
+    "nombre_es": "Mostrar Bordes",
+    "categoria": "Superficies",
+    "subCategoria": "Edición de Superficies",
+    "descripcion": "Resalta los bordes de superficies y polisuperficies. Es la herramienta principal para encontrar bordes desnudos (abiertos) en un modelo.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/showedges.png",
+    "colloquialisms": ["mostrar bordes", "bordes desnudos", "analisis de bordes", "huecos", "show edge"],
+    "consejo": "Usa esta herramienta siempre antes de exportar para impresión 3D para asegurarte de que tu modelo es un sólido cerrado (sin bordes desnudos).",
+    "quiz": {
+      "pregunta": "¿Para qué se utiliza principalmente el comando ShowEdges?",
+      "opciones": [
+        "Para cambiar el color de las líneas",
+        "Para engrosar los bordes de un objeto",
+        "Para encontrar bordes desnudos (huecos) en polisuperficies",
+        "Para ocultar las aristas de un sólido"
+      ],
+      "respuestaCorrecta": 2,
+      "feedbackCorrecto": "¡Correcto! ShowEdges es fundamental para diagnosticar modelos y encontrar dónde no están cerrados.",
+      "feedbackIncorrecto": "Incorrecto. Su uso principal es el análisis del modelo, específicamente para detectar bordes desnudos (abiertos)."
+    }
+  },
+  {
+    "nombre": "ShowEnds",
+    "nombre_es": "Mostrar Extremos de Curva",
+    "categoria": "Curvas",
+    "subCategoria": "Edición de Curvas",
+    "descripcion": "Muestra los puntos iniciales y finales de las curvas seleccionadas.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/showends.png",
+    "colloquialisms": ["mostrar extremos", "puntos finales", "inicio y fin de curva", "show curves ends"],
+    "consejo": "Muy útil para encontrar dónde una curva cerrada tiene su punto de costura o para detectar curvas superpuestas que parecen una sola.",
+    "quiz": {
+      "pregunta": "¿Qué información visual te proporciona el comando ShowEnds?",
+      "opciones": [
+        "El centro exacto de la curva",
+        "Los puntos de control de la curva",
+        "La dirección de la curva",
+        "Los puntos de inicio y fin de la curva"
+      ],
+      "respuestaCorrecta": 3,
+      "feedbackCorrecto": "¡Correcto! ShowEnds resalta claramente dónde empieza y dónde termina una curva.",
+      "feedbackIncorrecto": "Incorrecto. El comando muestra específicamente los extremos (inicio y fin) de las curvas."
+    }
+  },
+  {
+    "nombre": "NetworkSrf",
+    "nombre_es": "Superficie desde Red de Curvas",
+    "categoria": "Superficies",
+    "subCategoria": "Creación de Superficies",
+    "descripcion": "Crea una superficie a partir de una red de curvas que se cruzan. Las curvas en una dirección deben cruzar todas las curvas en la otra dirección.",
+    "gifUrl": "https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/networksrf.png",
+    "colloquialisms": ["red de curvas", "superficie por red", "surface from network of curves"],
+    "consejo": "Asegúrate de que todas las curvas de la red se intersecten entre sí para que el comando funcione correctamente.",
+    "quiz": {
+      "pregunta": "¿Qué condición deben cumplir las curvas para usar el comando NetworkSrf?",
+      "opciones": [
+        "Deben ser todas líneas rectas",
+        "Deben formar una red donde las curvas de una dirección crucen a las de la otra",
+        "Deben ser curvas cerradas",
+        "Deben estar en el mismo plano"
+      ],
+      "respuestaCorrecta": 1,
+      "feedbackCorrecto": "¡Correcto! NetworkSrf requiere una estructura tipo malla o red donde las curvas se cruzan.",
+      "feedbackIncorrecto": "Incorrecto. El comando necesita una red de curvas que se intersecten en dos direcciones."
+    }
+  }
+]
